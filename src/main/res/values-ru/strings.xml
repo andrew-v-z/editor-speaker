@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+  <string name="appName">Редактор-говорун</string>
+
+  <string name="search">Поиск…</string>
+  <string name="findAll">Найти все…</string>
+  <string name="speak">Чтение вслух</string>
+  <string name="newMic">Микрофон</string>
+  <string name="newFile">Новый</string>
+    <string name="open">Открыть файл…</string>
+  <string name="save_string">Сохранить</string>
+  <string name="storage">Хранилище</string>
+  <string name="openRecent_string">Недавние</string>
+  <string name="clearList">Очистить список</string>
+  <string name="saveAs">Сохранить как…</string>
+  <string name="detect">Обнаруживать</string>
+  <string name="viewMarkdown">Просмотр как HTML</string>
+    <string name="autoSave">Автосохранение</string>
+  <string name="wrap">Перенос строк</string>
+  <string name="suggest">Варианты слов</string>
+  <string name="highlight">Выделить синтаксис</string>
+  <string name="theme">Тема</string>
+  <string name="light">Светлая</string>
+  <string name="dark">Тёмная</string>
+  <string name="black">Черная</string>
+  <string name="retro">Ретро</string>
+  <string name="size">Размер шрифта</string>
+  <string name="small">Малый</string>
+  <string name="medium">Средний</string>
+  <string name="large">Крупный</string>
+  <string name="typeface">Тип шрифта</string>
+  <string name="mono">Моноширинный</string>
+  <string name="normal">Пропорциональный</string>
+  <string name="voice_prop">Настройка голоса</string>
+  <string name="share_chooser">Выбор приложения…</string>
+
+  <string name="tooLarge">Слишком большой %s</string>
+  <string name="choose">Выберите имя файла</string>
+  <string name="loading">Чтение…</string>
+
+  <string name="modified">Сохранить изменения?</string>
+  <string name="changedReload">Файл изменился, перечитать?</string>
+  <string name="changedOverwrite">Файл изменился, перезаписать?</string>
+  <string name="getlastfile">Загрузить последний файл?</string>
+
+  <string name="ok">ОК</string>
+  <string name="reload">Перечитать</string>
+  <string name="overwrite">Перезаписать</string>
+  <string name="discard_string">Не сохранять</string>
+  <string name="cancel">Отмена</string>
+
+</resources>

@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+build/
+captures/
+caches/
+daemon/
+wrapper/
+jdks/
+native/
+local.properties
+*.iml
+*.apk

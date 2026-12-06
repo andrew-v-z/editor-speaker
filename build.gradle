@@ -1,0 +1,49 @@
+buildscript {
+    repositories {
+        mavenCentral()
+        google()
+    }
+
+    dependencies {
+        classpath 'com.android.tools.build:gradle:4.2.2'
+    }
+}
+
+allprojects {
+    repositories {
+        mavenCentral()
+        google()
+    }
+}
+
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 29
+
+    defaultConfig {
+        applicationId "ru.a.editor_speaker"
+        minSdkVersion 26
+        targetSdkVersion 29
+        versionName "1.73"
+        versionCode 173
+
+        buildConfigField "long", "BUILT", System.currentTimeMillis() + "L"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lintOptions {
+        disable 'IconDensities', 'ContentDescription', 'OldTargetApi',
+            'NonConstantResourceId', 'ExpiredTargetSdkVersion',
+            'MediaCapabilities', 'FindViewByIdCast', 'WrongViewCast'
+        // abortOnError false
+    }
+}
+
+dependencies {
+    implementation 'org.commonmark:commonmark:0.18.0'
+}
