@@ -1,6 +1,5 @@
 .gradle/
 .idea/
-build/
 captures/
 caches/
 daemon/
