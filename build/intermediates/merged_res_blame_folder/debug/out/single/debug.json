@@ -1,0 +1,362 @@
+[
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\layout_wrap.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\layout\\wrap.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_stop.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_stop.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_picture_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_picture_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_view_as_list.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_view_as_list.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_sd_storage.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_sd_storage.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_volume_on_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_volume_on_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_sd_storage_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_sd_storage_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_new_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_new_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_picture_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_picture_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_video.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_video.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_volume_on.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_volume_on.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_video.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_video.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\color_text_color_retro.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\color\\text_color_retro.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable_edit_text_background.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable\\edit_text_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_reply_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_reply_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_reply.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_reply.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_mic_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_mic_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_new_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_new_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_view_as_list.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_view_as_list.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_volume_on_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_volume_on_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\raw_s.mp3.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\raw\\s.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_stop.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_stop.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_reply_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_reply_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_video.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_video.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_stop_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_stop_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\layout_edit.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\layout\\edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_sd_storage_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_sd_storage_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_collection_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_collection_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_picture.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_picture.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_mic.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_mic.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_save_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_save_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_view_as_list_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_view_as_list_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_stop_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_stop_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_collection_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_collection_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_picture_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_picture_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_collection.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_collection.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_volume_on.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_volume_on.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_volume_on.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_volume_on.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_mic_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_mic_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_reply_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_reply_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_mic_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_mic_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_sd_storage.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_sd_storage.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\menu_main_menu.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\menu\\main_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_mic.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_mic.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_volume_on_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_volume_on_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_save_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_save_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_reply.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_reply.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_volume_on.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_volume_on.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_new_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_new_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\layout_file.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\layout\\file.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_view_as_list.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_view_as_list.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_picture.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_picture.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\layout_save_path.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\layout\\save_path.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_picture_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_picture_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_view_as_list_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_view_as_list_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_stop.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_stop.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_picture.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_picture.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_reply.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_reply.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_view_as_list.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_view_as_list.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_reply.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_reply.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_mic_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_mic_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_stop.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_stop.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_collection.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_collection.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\xml_filepaths.xml.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\xml\\filepaths.xml"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_view_as_list_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_view_as_list_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_sd_storage.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_sd_storage.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_collection.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_collection.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_collection.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_collection.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_mic.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_mic.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_sd_storage_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_sd_storage_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_new_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_new_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_video.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_video.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_mic.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_mic.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_volume_on_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_volume_on_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_reply_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_reply_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_save_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_save_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_collection_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_collection_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_action_view_as_list_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_action_view_as_list_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_sd_storage.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_sd_storage.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_action_stop_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-xxhdpi\\ic_action_stop_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_stop_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_stop_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_action_save_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-hdpi\\ic_action_save_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_collection_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_collection_dark.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_picture.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_picture.png"
+    },
+    {
+        "merged": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_action_sd_storage_dark.png.flat",
+        "source": "C:\\Users\\Andy\\AndroidStudioProjects\\editor-speaker\\src\\main\\res\\drawable-mdpi\\ic_action_sd_storage_dark.png"
+    }
+]

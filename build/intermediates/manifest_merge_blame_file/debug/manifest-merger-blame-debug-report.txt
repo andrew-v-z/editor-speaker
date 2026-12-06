@@ -1,0 +1,118 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="ru.a.editor_speaker"
+4    android:installLocation="auto"
+5    android:versionCode="173"
+6    android:versionName="1.73" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="26"
+9-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml
+10        android:targetSdkVersion="29" />
+10-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml
+11
+12    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+12-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:9:3-79
+12-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:9:20-76
+13    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+13-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:10:3-78
+13-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:10:20-75
+14
+15    <application
+15-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:12:3-61:17
+16        android:allowBackup="true"
+16-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:13:7-33
+17        android:debuggable="true"
+18        android:extractNativeLibs="false"
+19        android:icon="@drawable/ic_launcher"
+19-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:14:7-43
+20        android:label="@string/appName"
+20-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:15:7-38
+21        android:requestLegacyExternalStorage="true"
+21-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:17:7-50
+22        android:theme="@style/AppDarkTheme" >
+22-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:16:7-42
+23        <activity
+23-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:20:5-38:16
+24            android:name="ru.a.editor_speaker.Editor"
+24-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:21:4-25
+25            android:exported="true"
+25-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:23:4-27
+26            android:screenOrientation="portrait"
+26-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:22:7-43
+27            android:windowSoftInputMode="stateHidden|adjustResize" >
+27-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:24:7-61
+28            <intent-filter>
+28-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:25:7-28:23
+29                <action android:name="android.intent.action.MAIN" />
+29-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:26:9-61
+29-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:26:17-58
+30
+31                <category android:name="android.intent.category.LAUNCHER" />
+31-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:27:9-69
+31-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:27:19-66
+32            </intent-filter>
+33            <intent-filter android:scheme="http" >
+33-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:29:7-37:23
+33-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:30:9-30
+34                <action android:name="android.intent.action.EDIT" />
+34-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:31:9-61
+34-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:31:17-58
+35                <action android:name="android.intent.action.SEND" />
+35-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:32:9-61
+35-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:32:17-58
+36                <action android:name="android.intent.action.VIEW" />
+36-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:33:9-61
+36-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:33:17-58
+37
+38                <category android:name="android.intent.category.DEFAULT" />
+38-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:35:9-68
+38-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:35:19-65
+39
+40                <data android:mimeType="text/*" />
+40-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:36:9-43
+40-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:36:15-40
+41            </intent-filter>
+42        </activity>
+43        <activity
+43-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:40:5-49:16
+44            android:name="ru.a.editor_speaker.Shortcut"
+44-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:41:7-30
+45            android:exported="true"
+45-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:42:7-30
+46            android:label="@string/newFile"
+46-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:43:7-38
+47            android:theme="@android:style/Theme.NoDisplay" >
+47-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:44:7-53
+48            <intent-filter>
+48-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:45:7-48:23
+49                <action android:name="android.intent.action.CREATE_SHORTCUT" />
+49-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:46:9-72
+49-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:46:17-69
+50
+51                <category android:name="android.intent.category.DEFAULT" />
+51-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:35:9-68
+51-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:35:19-65
+52            </intent-filter>
+53        </activity>
+54
+55        <provider
+55-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:51:5-59:16
+56            android:name="android.support.v4.content.FileProvider"
+56-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:52:9-63
+57            android:authorities="ru.a.editor_speaker.fileprovider"
+57-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:53:9-63
+58            android:exported="false"
+58-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:54:9-33
+59            android:grantUriPermissions="true" >
+59-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:55:9-43
+60            <meta-data
+60-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:56:7-58:47
+61                android:name="android.support.FILE_PROVIDER_PATHS"
+61-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:57:11-61
+62                android:resource="@xml/filepaths" />
+62-->C:\Users\Andy\AndroidStudioProjects\editor-speaker\src\main\AndroidManifest.xml:58:11-44
+63        </provider>
+64    </application>
+65
+66</manifest>

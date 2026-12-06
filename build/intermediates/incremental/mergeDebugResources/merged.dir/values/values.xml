@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorBlackBackground">#000000</color>
+    <color name="colorRetroBackground">#000000</color>
+    <color name="colorRetroForeground">#00ff00</color>
+    <color name="colorRetroForegroundDisabled">#4c00ff00</color>
+    <string name="appName">Editor-Speaker</string>
+    <string name="autoSave">Auto save</string>
+    <string name="black">Black</string>
+    <string name="cancel">Cancel</string>
+    <string name="changedOverwrite">This file has changed, do you want to overwrite it?</string>
+    <string name="changedReload">This file has changed, do you want to reload it?</string>
+    <string name="choose">Choose a file name</string>
+    <string name="clearList">Clear list</string>
+    <string name="dark">Dark</string>
+    <string name="detect">Detect</string>
+    <string name="discard_string">Discard</string>
+    <string name="findAll">Find all…</string>
+    <string name="getlastfile">Load last viewed file?</string>
+    <string name="highlight">Highlight syntax</string>
+    <string name="large">Large</string>
+    <string name="light">Light</string>
+    <string name="loading">Loading…</string>
+    <string name="medium">Medium</string>
+    <string name="modified">You have unsaved changes. Do you want to save your changes?</string>
+    <string name="mono">Monospace</string>
+    <string name="newFile">New file</string>
+    <string name="newMic">Microphone</string>
+    <string name="normal">Proportional</string>
+    <string name="ok">OK</string>
+    <string name="open">Open file…</string>
+    <string name="openRecent_string">Open recent</string>
+    <string name="overwrite">Overwrite</string>
+    <string name="reload">Reload</string>
+    <string name="retro">Retro</string>
+    <string name="saveAs">Save as…</string>
+    <string name="save_string">Save</string>
+    <string name="search">Search…</string>
+    <string name="share_chooser">App choice…</string>
+    <string name="size">Text size</string>
+    <string name="small">Small</string>
+    <string name="speak">Speak</string>
+    <string name="storage">Storage</string>
+    <string name="suggest">Suggestions</string>
+    <string name="theme">Theme</string>
+    <string name="tooLarge">Too large %s</string>
+    <string name="typeface">Typeface</string>
+    <string name="viewMarkdown">View as HTML</string>
+    <string name="voice_prop">Set voice</string>
+    <string name="wrap">Word wrap</string>
+    <style name="ActionButtonStyle" parent="@android:style/Widget.Holo.ActionButton">
+    <item name="android:minWidth">40dip</item>
+    <item name="android:paddingLeft">0dip</item>
+    <item name="android:paddingRight">0dip</item>
+  </style>
+    <style name="AlertDialogCustom" parent="@android:style/Theme.Dialog">
+    <item name="android:editTextBackground">@drawable/edit_text_background</item>
+  </style>
+    <style name="AppBaseTheme" parent="android:Theme.Holo.Light.DarkActionBar">
+  </style>
+    <style name="AppBlackTheme" parent="AppDarkBaseTheme">
+    <item name="application">@drawable/ic_action_stop_dark</item>
+    <item name="external">@drawable/ic_action_sd_storage_dark</item>
+    <item name="file">@drawable/ic_action_view_as_list_dark</item>
+    <item name="folder">@drawable/ic_action_collection_dark</item>
+    <item name="audio">@drawable/ic_action_volume_on_dark</item>
+    <item name="image">@drawable/ic_action_picture_dark</item>
+    <item name="parent">@drawable/ic_action_reply_dark</item>
+    <item name="video">@drawable/ic_action_mic_dark</item>
+    <item name="android:actionButtonStyle">@style/ActionButtonStyle</item>
+
+    <item name="android:editTextBackground">@drawable/edit_text_background</item>
+    <item name="background">@color/colorBlackBackground</item>
+  </style>
+    <style name="AppDarkBaseTheme" parent="android:Theme.Holo">
+  </style>
+    <style name="AppDarkTheme" parent="AppDarkBaseTheme">
+    <item name="application">@drawable/ic_action_stop_dark</item>
+    <item name="external">@drawable/ic_action_sd_storage_dark</item>
+    <item name="file">@drawable/ic_action_view_as_list_dark</item>
+    <item name="folder">@drawable/ic_action_collection_dark</item>
+    <item name="audio">@drawable/ic_action_volume_on_dark</item>
+    <item name="image">@drawable/ic_action_picture_dark</item>
+    <item name="parent">@drawable/ic_action_reply_dark</item>
+    <item name="video">@drawable/ic_action_mic_dark</item>
+    <item name="android:actionButtonStyle">@style/ActionButtonStyle</item>
+  </style>
+    <style name="AppRetroTheme" parent="AppDarkBaseTheme">
+    <item name="application">@drawable/ic_action_stop_dark</item>
+    <item name="external">@drawable/ic_action_sd_storage_dark</item>
+    <item name="file">@drawable/ic_action_view_as_list_dark</item>
+    <item name="folder">@drawable/ic_action_collection_dark</item>
+    <item name="audio">@drawable/ic_action_volume_on_dark</item>
+    <item name="image">@drawable/ic_action_picture_dark</item>
+    <item name="parent">@drawable/ic_action_reply_dark</item>
+    <item name="video">@drawable/ic_action_mic_dark</item>
+    <item name="android:actionButtonStyle">@style/ActionButtonStyle</item>
+
+    <item name="android:editTextBackground">@drawable/edit_text_background</item>
+    <item name="background">@color/colorRetroBackground</item>
+
+    <item name="android:textColorPrimary">@color/text_color_retro</item>
+    <item name="android:textColorSecondary">@color/text_color_retro</item>
+    <item name="android:textColorTertiary">@color/text_color_retro</item>
+
+  </style>
+    <style name="AppTheme" parent="AppBaseTheme">
+    <item name="application">@drawable/ic_action_stop</item>
+    <item name="external">@drawable/ic_action_sd_storage</item>
+    <item name="file">@drawable/ic_action_view_as_list</item>
+    <item name="folder">@drawable/ic_action_collection</item>
+    <item name="audio">@drawable/ic_action_volume_on</item>
+    <item name="image">@drawable/ic_action_picture</item>
+    <item name="parent">@drawable/ic_action_reply</item>
+    <item name="video">@drawable/ic_action_video</item>
+    <item name="mic">@drawable/ic_action_mic</item>
+    <item name="android:actionButtonStyle">@style/ActionButtonStyle</item>
+  </style>
+    <declare-styleable name="Editor">
+
+    <attr format="reference" name="background"/>
+
+    <attr format="reference" name="application"/>
+    <attr format="reference" name="external"/>
+    <attr format="reference" name="folder"/>
+    <attr format="reference" name="parent"/>
+    <attr format="reference" name="audio"/>
+    <attr format="reference" name="image"/>
+    <attr format="reference" name="video"/>
+    <attr format="reference" name="mic"/>
+    <attr format="reference" name="file"/>
+
+  </declare-styleable>
+</resources>
