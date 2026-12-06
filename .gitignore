@@ -1,5 +1,8 @@
 .gradle/
 .idea/
+build/intermediates/
+build/tmp/
+build/generated/
 captures/
 caches/
 daemon/
